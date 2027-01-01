@@ -31,7 +31,7 @@ dependencies {
 
   compileOnly("com.datastax.oss:java-driver-core:4.17.0")
 
-  compileOnly("org.json:json:20260814")
+  compileOnly("org.json:json:20261213")
 
   implementation("net.sourceforge.htmlunit:htmlunit:2.70.0")
   implementation("commons-io:commons-io:2.22.0")
